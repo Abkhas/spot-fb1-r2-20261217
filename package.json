@@ -1,0 +1,13 @@
+{
+  "name": "sunrise-orchard-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "THE SUNRISE ORCHARD ATLAS - a 2,880-plate spot-the-difference game",
+  "scripts": {
+    "serve": "node serve.ts",
+    "validate": "node tools/validate.mjs",
+    "dossier": "node main.ts",
+    "shots": "node tools/shots.mjs"
+  }
+}

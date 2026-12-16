@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE SUNRISE ORCHARD ATLAS</title>
+<style>
+  html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #2c1628;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #game {
+    width: min(100vw, calc(100vh * 1.6));
+    height: auto;
+    aspect-ratio: 1024 / 640;
+    display: block;
+    touch-action: none;
+    cursor: crosshair;
+    user-select: none;
+    -webkit-user-select: none;
+    background: #fff2cf;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  }
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1024" height="640" aria-label="THE SUNRISE ORCHARD ATLAS: a bright spot-the-difference game with two floating orchard plates, 14 differences per plate, a rival who steals one every 18 seconds, and a priced BANK or CARRY decision."></canvas>
+<p id="status" role="status" aria-live="polite">THE SUNRISE ORCHARD ATLAS. Find 14 differences per plate. Press 1 to bank, 2 to carry, 3 for UV lamp, 4 for hint, C for codex, A for atlas.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
